@@ -13,11 +13,13 @@ public class Main {
         for (int i = 0; i < tekst.length(); i++) {
             char znak=tekst.charAt(i);
 
-            if ( znak>='a' && znak <='z') {
+            if ( znak>='a' && znak <='z' +'š'+'č'+'ć'+'ž') {
                 slova++;
-            }else if ( znak>='0' && znak<='9') {
+                 }else if   (znak>='A' && znak <='Z' +'Š'+'Ć'+'Č'+'Đ'+'Ž'){
+                    slova++;
+                 }else if ( znak>='0' && znak<='9') {
                 brojevi++;
-            }else {
+                 }else {
                 ostali++;
             }
             }
